@@ -1,4 +1,4 @@
- name: Build Signor Mohamed APK
+name: Build Signor Mohamed APK
 
 on:
   push:
